@@ -1,0 +1,178 @@
+/* Fonte e fundo */
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url('imagens/fundo-ghibli.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #2d2d2d;
+}
+
+/* Cabeçalho */
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: rgba(255, 255, 255, 0.85);
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3em;
+  color: #3a5a40;
+}
+
+.subtitulo {
+  font-size: 1.2em;
+  color: #588157;
+}
+
+/* Botões de idioma */
+.idiomas {
+  margin-top: 10px;
+}
+
+.idiomas button {
+  background-color: #bc6c25;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin: 0 5px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Lanternas animadas */
+.lanternas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.lanterna {
+  position: absolute;
+  width: 40px;
+  height: 60px;
+  background: radial-gradient(circle, #ffcc88 30%, #ff8844 100%);
+  border-radius: 50% 50% 40% 40%;
+  animation: flutuar 10s infinite ease-in-out;
+}
+
+.lanterna:nth-child(1) { left: 20%; animation-delay: 0s; }
+.lanterna:nth-child(2) { left: 50%; animation-delay: 3s; }
+.lanterna:nth-child(3) { left: 80%; animation-delay: 6s; }
+
+@keyframes flutuar {
+  0% { top: 100%; opacity: 0; }
+  10% { opacity: 1; }
+  50% { top: 50%; }
+  100% { top: -10%; opacity: 0; }
+}
+
+/* Seções principais */
+.linha-do-tempo, .curiosidades {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+  background-color: #fefae0;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.linha-do-tempo h2, .curiosidades h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5em;
+  color: #3a5a40;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.evento {
+  margin-bottom: 40px;
+  animation: fadeIn 2s ease-in;
+}
+
+.evento h3 {
+  font-size: 1.6em;
+  color: #588157;
+  margin-bottom: 10px;
+}
+
+.evento p {
+  font-size: 1.1em;
+  color: #2d2d2d;
+}
+
+/* Imagens */
+.imagem-capitulo {
+  display: block;
+  margin: 20px auto;
+  width: 280px;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.imagem-capitulo:hover {
+  transform: scale(1.05);
+}
+
+/* Curiosidades */
+.curiosidades ul {
+  list-style: none;
+  padding: 0;
+}
+
+.curiosidades li {
+  font-size: 1.1em;
+  margin-bottom: 12px;
+  color: #2d2d2d;
+}
+
+.curiosidades a {
+  color: #bc6c25;
+  text-decoration: underline;
+}
+
+/* Botão de currículo */
+.curriculo {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.botao-curriculo {
+  background-color: #bc6c25;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 1.1em;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  transition: background-color 0.3s ease;
+}
+
+.botao-curriculo:hover {
+  background-color: #a65c1f;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 30px;
+  font-size: 0.9em;
+  color: #3a5a40;
+}
+
+/* Animação */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>A Travessia de Érika</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <audio autoplay loop>
+    <source src="https://files.catbox.moe/1z9g9p.mp3" type="audio/mpeg">
+  </audio>
+
+  <header>
+    <h1>🌌 A Travessia de Érika</h1>
+    <p class="subtitulo">Um portfólio inspirado em A Viagem de Chihiro</p>
+    <div class="idiomas">
+      <button onclick="mudarIdioma('pt')">🇧🇷 Português</button>
+      <button onclick="mudarIdioma('en')">🇺🇸 English</button>
+    </div>
+  </header>
+
+  <div class="lanternas">
+    <div class="lanterna"></div>
+    <div class="lanterna"></div>
+    <div class="lanterna"></div>
+  </div>
+
+  <section class="linha-do-tempo">
+    <h2>🕰️ Minha Jornada Encantada</h2>
+
+    <div class="evento">
+      <h3>🎼 A Música que Me Trouxe Disciplina</h3>
+      <p>Tocar órgão na igreja foi meu primeiro portal. Aprendi sobre ritmo, escuta e presença. A música me ensinou a ser paciente e dedicada — valores que levo para minha vida profissional.</p>
+      <img src="imagens/minha-foto1.jpg" alt="Érika tocando órgão" class="imagem-capitulo">
+    </div>
+
+    <div class="evento">
+      <h3>🏦 Bradesco – O Primeiro Despertar Profissional</h3>
+      <p>Minha entrada no mundo corporativo foi no Bradesco. Aprendi sobre atendimento, processos e responsabilidade. Foi como atravessar o túnel de Chihiro: tudo era novo, mas cheio de potencial.</p>
+      <img src="imagens/minha-foto2.jpg" alt="Érika no Bradesco" class="imagem-capitulo">
+    </div>
+
+    <div class="evento">
+      <h3>💊 Grupo DPSP – Cuidando com Empatia</h3>
+      <p>Atender clientes em momentos delicados me ensinou empatia, agilidade e escuta. Como Chihiro na casa de banhos, aprendi que servir com atenção transforma relações.</p>
+      <img src="imagens/minha-foto3.jpg" alt="Érika no Grupo DPSP" class="imagem-capitulo">
+    </div>
+
+    <div class="evento">
+      <h3>📚 Conhecimentos que Me Fortalecem</h3>
+      <p>Na <strong>Escola da Nuvem</strong>, aprendi sobre tecnologia e infraestrutura. Com a <strong>SoulCode</strong>, mergulhei na <em>análise de dados</em>. E no curso de <strong>ADS</strong>, desenvolvo habilidades técnicas que me preparam para desafios maiores.</p>
+    </div>
+  </section>
+
+  <section class="curiosidades">
+    <h2>🌸 Curiosidades Encantadas</h2>
+    <ul>
+      <li>🧏‍♀️ Estou aprendendo <strong>Libras</strong> para ampliar minha comunicação e inclusão.</li>
+      <li>🎸 Estudo <strong>violão</strong> como forma de expressão e equilíbrio emocional.</li>
+      <li>🐾 Amo <strong>animais</strong> e acredito na conexão entre todos os seres vivos.</li>
+      <li>🔗 Me acompanhe no <a href="https://www.linkedin.com/in/erikazcarvalho" target="_blank">LinkedIn</a> para ver minha jornada profissional.</li>
+    </ul>
+  </section>
+
+  <section class="curriculo">
+    <a href="imagens/curriculo-erika.pdf" download class="botao-curriculo">📄 Baixar Currículo Encantado</a>
+  </section>
+
+  <footer>
+    <p>Obrigada por visitar meu mundo encantado 🌙</p>
+    <p>© Érika Zavatini de Carvalho</p>
+  </footer>
+
+  <script>
+    function mudarIdioma(idioma) {
+      alert("Versão em " + (idioma === 'pt' ? 'Português' : 'Inglês') + " em breve!");
+    }
+  </script>
+</body>
+</html>
